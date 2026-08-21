@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="692" viewBox="0 0 830 692" font-family="'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+  <rect width="830" height="692" fill="#080c08"/>
+  <rect x="8" y="8" width="814" height="676" rx="14" fill="#0b120c" stroke="#1d2b1e" stroke-width="1.5"/>
+  <rect x="9" y="9" width="812" height="52" rx="13" fill="#101a11"/>
+  <rect x="9" y="40" width="812" height="22" fill="#101a11"/>
+  <line x1="9" y1="62" x2="821" y2="62" stroke="#1d2b1e" stroke-width="1.5"/>
+  <circle cx="40" cy="35" r="7" fill="#1e3322"/>
+  <circle cx="64" cy="35" r="7" fill="#1e3322"/>
+  <circle cx="88" cy="35" r="7" fill="#1e3322"/>
+  <text x="794" y="41" font-size="14" fill="#4a6b4f" text-anchor="end">jeojdi1@opendrone: ~</text>
+  <text x="42" y="118" font-size="15"><tspan fill="#4a6b4f" font-weight="normal">$ cat opendrone/README</tspan></text>
+<text x="42" y="154" font-size="26" font-weight="bold" fill="#7dffa0" letter-spacing="1">OPENDRONE</text>
+<text x="42" y="188" font-size="15"><tspan fill="#3fae5c" font-weight="normal">indoor autonomous drone navigation — voice, 3D vision, spatial AI</tspan></text>
+<text x="42" y="214" font-size="15"><tspan fill="#3fae5c" font-weight="normal">no GPS · no mocap rig · just a drone and a laptop</tspan></text>
+<text x="42" y="250" font-size="15"><tspan fill="#4a6b4f" font-weight="normal">$ </tspan><tspan fill="#4a6b4f" font-weight="normal">./opendrone --features</tspan></text>
+<text x="42" y="282" font-size="15"><tspan fill="#3fae5c" font-weight="normal">★ </tspan><tspan fill="#7dffa0" font-weight="bold">voice → flight</tspan><tspan fill="#56e07a" font-weight="normal"> — &quot;go check the kitchen&quot; becomes a flight plan</tspan></text>
+<text x="42" y="308" font-size="15"><tspan fill="#3fae5c" font-weight="normal">★ </tspan><tspan fill="#7dffa0" font-weight="bold">3D vision</tspan><tspan fill="#56e07a" font-weight="normal"> — monocular depth + spatial mapping in real time</tspan></text>
+<text x="42" y="334" font-size="15"><tspan fill="#3fae5c" font-weight="normal">★ </tspan><tspan fill="#7dffa0" font-weight="bold">indoor nav</tspan><tspan fill="#56e07a" font-weight="normal"> — obstacle-aware pathing where GPS can&#x27;t reach</tspan></text>
+<text x="42" y="370" font-size="15"><tspan fill="#4a6b4f" font-weight="normal">$ </tspan><tspan fill="#4a6b4f" font-weight="normal">./opendrone --stack</tspan></text>
+<text y="402" font-size="15"><tspan x="42" fill="#7dffa0" font-weight="bold">control</tspan><tspan x="192" fill="#56e07a">python · djitellopy · pid loops</tspan></text>
+<text y="425" font-size="15"><tspan x="42" fill="#7dffa0" font-weight="bold">vision</tspan><tspan x="192" fill="#56e07a">opencv · monocular depth estimation</tspan></text>
+<text y="448" font-size="15"><tspan x="42" fill="#7dffa0" font-weight="bold">voice</tspan><tspan x="192" fill="#56e07a">whisper → intent parsing → action graph</tspan></text>
+<text y="471" font-size="15"><tspan x="42" fill="#7dffa0" font-weight="bold">spatial</tspan><tspan x="192" fill="#56e07a">occupancy grid + frontier exploration</tspan></text>
+<text x="42" y="504" font-size="15"><tspan fill="#4a6b4f" font-weight="normal">$ </tspan><tspan fill="#4a6b4f" font-weight="normal">git log --oneline | tail -1</tspan></text>
+<text x="42" y="536" font-size="15"><tspan fill="#4a6b4f" font-weight="normal">a1b2c3d </tspan><tspan fill="#56e07a" font-weight="normal">built in a weekend, flown into exactly one (1) wall</tspan></text>
+<text x="42" y="572" font-size="15"><tspan fill="#4a6b4f" font-weight="normal">$ </tspan><tspan fill="#4a6b4f" font-weight="normal">cd .. &amp;&amp; gh profile</tspan></text>
+<text x="42" y="604" font-size="15"><tspan fill="#3fae5c" font-weight="normal">→ </tspan><tspan fill="#7dffa0" font-weight="bold">github.com/jeojdi1</tspan><tspan fill="#56e07a" font-weight="normal"> · more projects on devpost.com/Jeojdi</tspan></text>
+<text x="42" y="638" font-size="15" fill="#4a6b4f">$ </text>
+<rect x="62" y="625" width="9" height="17" fill="#56e07a"><animate attributeName="opacity" values="1;1;0;0" dur="1.2s" repeatCount="indefinite"/></rect>
+</svg>
